@@ -16,7 +16,6 @@
   - Default branch を `develop` にする
   - Pull Requests → Automatically delete head branches を ON にする
 - Settings → Rules → Rulesets で、ブランチの保護を設定する
-- GitHub Actions を使う場合は、Settings → Actions → General → Workflow permissions を、使う workflow に合わせて設定する
 
 ### ファイル
 
