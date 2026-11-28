@@ -10,6 +10,11 @@
 
 <!-- やり終えたら、この節は消す -->
 
+### テンプレートから作るとき
+
+- 「Include all branches」はオフのままにする。オンにすると、ブランチどうしの履歴がつながらず、`develop` から `master` への PR を作れなくなる
+- 作ったら、`develop` から `master` を切る
+
 ### GitHub の設定
 
 - Settings → General
