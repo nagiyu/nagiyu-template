@@ -31,6 +31,8 @@
 
 ## ブランチとリリース
 
+> nagiyu-template 自体は版を持たず、`develop` だけを持つ (`master` は無い)。テンプレートから作ったリポジトリでは、この注記を消す
+
 - 既定のブランチは `develop`。作業ブランチから `develop` へ PR で入れる
 - リリースがあるリポジトリは、`develop` から `release/vX.Y.Z` を切って版を上げ、`master` へ PR を出す。`master` に入ったら、版が変わったものをリリースする
 - 考え方は nagiyu-platform の [ブランチの規約](https://github.com/nagiyu/nagiyu-platform/blob/develop/docs/platform/rules/branching.md) と同じ
